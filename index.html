@@ -1,0 +1,1008 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Harsha Ganti | Cybersecurity & Data Engineer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #080D1B;
+      --bg-header: #111827;
+      --bg-card: #172033;
+      --accent: #38BDF8;
+      --accent-gold: #FBBF24;
+      --text-main: #F8FAFC;
+      --text-muted: #B6C2D2;
+      --border: rgba(148,163,184,0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+
+    /* HEADER */
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 100px 20px 60px;
+
+      background:
+        radial-gradient(
+          circle at top left,
+          rgba(56,189,248,0.12),
+          transparent 45%
+        ),
+        linear-gradient(135deg, #111827, #080D1B 75%);
+    }
+
+    /* NAVIGATION */
+
+    nav {
+      position: absolute;
+      top: 25px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 22px;
+      background: rgba(23,32,51,0.95);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      z-index: 10;
+    }
+
+    nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #080D1B;
+      background: var(--accent-gold);
+    }
+
+    header h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+      letter-spacing: -1px;
+    }
+
+    header h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent-gold);
+      margin-bottom: 20px;
+    }
+
+    header p {
+      max-width: 750px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .links {
+      margin-top: 20px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 8px;
+      padding: 10px 22px;
+      border: 1px solid var(--accent);
+      border-radius: 25px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      background: var(--accent);
+      color: #080D1B;
+      transform: translateY(-3px);
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 80px 12%;
+    }
+
+    h2 {
+      font-size: 1.9rem;
+      color: var(--accent-gold);
+      margin-bottom: 35px;
+      border-bottom: 2px solid rgba(251,191,36,0.35);
+      padding-bottom: 12px;
+      letter-spacing: 0.3px;
+    }
+
+    /* PROJECT AND GENERAL CARDS */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      padding: 26px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.5);
+      border-color: rgba(56,189,248,0.5);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #F8FAFC;
+      font-size: 1.1rem;
+    }
+
+    .card p,
+    .card li {
+      color: var(--text-muted);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .card a {
+      color: var(--accent);
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    .card a:hover {
+      color: var(--accent-gold);
+    }
+
+    /* CYBERSECURITY SKILLS */
+
+    .security-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .security-card {
+      background: linear-gradient(
+        145deg,
+        #172033,
+        #111827
+      );
+      padding: 28px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .security-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+      box-shadow: 0 18px 40px rgba(56,189,248,0.1);
+    }
+
+    .security-card h3 {
+      color: var(--accent-gold);
+      font-size: 1.15rem;
+      margin-top: 0;
+      margin-bottom: 22px;
+      line-height: 1.5;
+    }
+
+    .security-items {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .security-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-width: 0;
+      min-height: 105px;
+      padding: 12px 5px;
+      border-radius: 12px;
+      background: rgba(8,13,27,0.65);
+      border: 1px solid rgba(148,163,184,0.1);
+      transition: 0.3s;
+    }
+
+    .security-item:hover {
+      background: rgba(56,189,248,0.1);
+      border-color: rgba(56,189,248,0.45);
+      transform: translateY(-4px);
+    }
+
+    .security-item img {
+      width: 36px;
+      height: 36px;
+      object-fit: contain;
+      margin-bottom: 9px;
+    }
+
+    .security-item p {
+      color: #E2E8F0;
+      font-size: 0.76rem;
+      font-weight: 500;
+      line-height: 1.4;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    /* EXISTING TECHNICAL SKILLS */
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .skills div {
+      padding: 12px 5px;
+      border-radius: 12px;
+      background: rgba(8,13,27,0.5);
+      transition: 0.3s;
+    }
+
+    .skills div:hover {
+      background: rgba(56,189,248,0.1);
+      transform: translateY(-4px);
+    }
+
+    .skills img {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+      display: inline-block;
+    }
+
+    .skills p {
+      color: #E2E8F0;
+      font-size: 0.88rem;
+      margin: 8px 0 0;
+      font-weight: 500;
+    }
+
+    .logo-fallback {
+      display: none;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      padding-top: 12px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      background: #050914;
+      border-top: 1px solid var(--border);
+    }
+
+    /* RESPONSIVE DESIGN */
+
+    @media (max-width: 768px) {
+      section {
+        padding: 60px 7%;
+      }
+
+      header {
+        padding-top: 130px;
+      }
+
+      nav {
+        top: 15px;
+        width: 94%;
+        border-radius: 15px;
+        gap: 5px;
+      }
+
+      nav a {
+        font-size: 0.78rem;
+        padding: 6px 8px;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+      }
+
+      header h3 {
+        font-size: 0.95rem;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .security-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .security-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header id="home">
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#security">Security Skills</a>
+    <a href="#skills">Technical Skills</a>
+    <a href="#certificates">Certificates</a>
+  </nav>
+
+  <h1>Harsha Ganti</h1>
+
+  <h3>Cybersecurity • Data Engineering • Web Developer • Machine Learning</h3>
+
+  <p>
+    Master's graduate in Information Systems Security from Concordia University
+    with hands-on experience building secure, data-driven, and real-time systems.
+    Strong interest in cybersecurity, privacy engineering, and intelligent
+    monitoring solutions.
+  </p>
+
+  <div class="links">
+    <a href="mailto:saiharshaganti@gmail.com">Email</a>
+
+    <a href="https://www.linkedin.com/in/harsha-ganti-a76b9b249/"
+       target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+    <a href="https://github.com/harshaprince02"
+       target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+
+</header>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects">
+
+  <h2>Projects</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Real-Time Video Anomaly Detection System</h3>
+      <ul>
+        <li>Engineered a real-time surveillance system using Python and OpenCV</li>
+        <li>Applied object tracking and motion analysis for behavior classification</li>
+        <li>Detected intrusions, panic events, and abnormal motion with automated logging</li>
+      </ul>
+      <a href="https://github.com/harshaprince02/Real-Time-Video-Anomaly-Detection-System" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>Smart Meter Privacy Dashboard</h3>
+      <ul>
+        <li>Developed an interactive dashboard simulating household energy consumption using Streamlit</li>
+        <li>Implemented differential privacy with Laplace noise to analyze privacy–utility trade-offs</li>
+        <li>Designed NILM-based appliance detection to demonstrate sensitive behavior leakage</li>
+      </ul>
+      <a href="https://github.com/harshaprince02/Smart-Meter-Privacy-Dashboard" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>Fake URL Detector (ML-Based Phishing Detection)</h3>
+      <ul>
+        <li>Built a Flask-based application to detect phishing and malicious URLs using Random Forest classification</li>
+        <li>Engineered URL feature extraction with DNS/WHOIS analysis and brand spoofing detection</li>
+        <li>Integrated Google Safe Browsing API for real-time threat validation</li>
+      </ul>
+      <a href="https://github.com/harshaprince02/Fake-URL-Detector" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>ChatApp with AI</h3>
+      <ul>
+        <li>Developed a real-time chat application with AI-assisted interactions</li>
+        <li>Implemented API-driven communication between frontend and backend services</li>
+        <li>Applied DevOps tools to deploy and optimize application performance</li>
+      </ul>
+      <a href="https://github.com/harshaprince02/Chatapp-with-AI" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>Implementing RSA Encryption and Digital Signatures</h3>
+      <ul>
+        <li>Engineered an RSA-based cryptographic system for secure data transmission</li>
+        <li>Implemented key generation, encryption, and decryption using modular arithmetic</li>
+        <li>Designed structured key management for secure communication workflows</li>
+      </ul>
+      <a href="https://github.com/harshaprince02/Implementing-RSA-Encryption-and-Digital-Signatures" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>KeySentry – Secure Password Manager</h3>
+      <ul>
+        <li>Developed a secure password manager with strong data validation and modular backend architecture</li>
+        <li>Implemented secure credential handling and scalable API-based communication</li>
+        <li>Focused on data integrity, security best practices, and usability</li>
+      </ul>
+      <a href="https://github.com/harshaprince02/Keysentry" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>IoT Device Manager</h3>
+      <ul>
+        <li>Designed a system to monitor and analyze IoT network traffic</li>
+        <li>Implemented ETL-style packet ingestion using Scapy and SQLite</li>
+        <li>Visualized device activity and performance metrics for monitoring</li>
+      </ul>
+      <a href="https://github.com/harshaprince02/iot_manager" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>AI Air Canvas – Virtual Gesture Drawing</h3>
+      <ul>
+        <li>Developed a real-time virtual drawing application using hand-tracking and gesture recognition via webcam input</li>
+        <li>Implemented finger-state detection and motion smoothing to enable stable, touchless drawing and erasing in mid-air</li>
+        <li>Designed an interactive on-screen UI with dynamic color selection, brush sizing, and gesture-based canvas clearing</li>
+        <li>Optimized performance through frame resizing, model complexity tuning, and FPS monitoring for smooth real-time interaction</li>
+      </ul>
+      <a href="https://github.com/harshaprince02/AI-Air-Canvas" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= CYBERSECURITY SKILLS ================= -->
+
+<section id="security">
+
+  <h2>Cybersecurity & Security Operations</h2>
+
+  <div class="security-grid">
+
+    <!-- CATEGORY 1 -->
+
+    <div class="security-card">
+
+      <h3>Cybersecurity & Security Operations</h3>
+
+      <div class="security-items">
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/shield-check.svg?color=%2338BDF8" alt="Cybersecurity icon">
+          <p>Cybersecurity</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/radar.svg?color=%2338BDF8" alt="SOC icon">
+          <p>Security Operations Center (SOC)</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/activity.svg?color=%2338BDF8" alt="Security monitoring icon">
+          <p>Security Monitoring</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/scan-search.svg?color=%2338BDF8" alt="Threat detection icon">
+          <p>Threat Detection</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/siren.svg?color=%2338BDF8" alt="Incident response icon">
+          <p>Incident Response</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/search-check.svg?color=%2338BDF8" alt="Security analysis icon">
+          <p>Security Analysis</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/binoculars.svg?color=%2338BDF8" alt="Threat intelligence icon">
+          <p>Threat Intelligence</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/file-search.svg?color=%2338BDF8" alt="Log analysis icon">
+          <p>Log Analysis</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- CATEGORY 2 -->
+
+    <div class="security-card">
+
+      <h3>Network & Infrastructure Security</h3>
+
+      <div class="security-items">
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/network.svg?color=%2338BDF8" alt="Network security icon">
+          <p>Network Security</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/shield.svg?color=%2338BDF8" alt="Firewall icon">
+          <p>Firewall Administration</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://cdn.simpleicons.org/fortinet/EE3124" alt="Fortinet logo">
+          <p>Fortinet</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/lock-keyhole.svg?color=%2338BDF8" alt="VPN icon">
+          <p>VPN Configuration</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/waypoints.svg?color=%2338BDF8" alt="Traffic analysis icon">
+          <p>Network Traffic Analysis</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/radar.svg?color=%2338BDF8" alt="IDS icon">
+          <p>Intrusion Detection Systems (IDS)</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/shield-alert.svg?color=%2338BDF8" alt="IPS icon">
+          <p>Intrusion Prevention Systems (IPS)</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- CATEGORY 3 -->
+
+    <div class="security-card">
+
+      <h3>Vulnerability Management</h3>
+
+      <div class="security-items">
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/scan-eye.svg?color=%2338BDF8" alt="Vulnerability assessment icon">
+          <p>Vulnerability Assessment</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/shield-alert.svg?color=%2338BDF8" alt="Vulnerability management icon">
+          <p>Vulnerability Management</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/bug.svg?color=%2338BDF8" alt="Penetration testing icon">
+          <p>Penetration Testing</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/terminal.svg?color=%2338BDF8" alt="Ethical hacking icon">
+          <p>Ethical Hacking</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/clipboard-check.svg?color=%2338BDF8" alt="Security auditing icon">
+          <p>Security Auditing</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%2338BDF8" alt="Risk assessment icon">
+          <p>Risk Assessment</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/search-code.svg?color=%2338BDF8" alt="Vulnerability research icon">
+          <p>Vulnerability Research</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- CATEGORY 4 -->
+
+    <div class="security-card">
+
+      <h3>Security Tools</h3>
+
+      <div class="security-items">
+
+        <div class="security-item">
+          <img src="https://cdn.simpleicons.org/splunk/65A637" alt="Splunk logo">
+          <p>Splunk</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://cdn.simpleicons.org/ibm/FFFFFF" alt="IBM logo">
+          <p>IBM QRadar</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://cdn.simpleicons.org/microsoftazure/0078D4" alt="Microsoft Azure logo">
+          <p>Microsoft Sentinel</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark logo">
+          <p>Wireshark</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://api.iconify.design/lucide/network.svg?color=%2338BDF8" alt="Nmap icon">
+          <p>Nmap</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://cdn.simpleicons.org/tenable/00B4B4" alt="Tenable logo">
+          <p>Nessus</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux logo">
+          <p>Kali Linux</p>
+        </div>
+
+        <div class="security-item">
+          <img src="https://cdn.simpleicons.org/wazuh/00A3E0" alt="Wazuh logo">
+          <p>Wazuh</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= TECHNICAL SKILLS ================= -->
+
+<section id="skills">
+
+  <h2>Technical Skills</h2>
+
+  <div class="grid">
+
+    <!-- PROGRAMMING LANGUAGES -->
+
+    <div class="card">
+      <h3>Programming Languages</h3>
+
+      <div class="skills">
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+          <p>Python</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C">
+          <p>C</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+          <p>C++</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+          <p>Java</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+          <p>JavaScript</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+          <p>PHP</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- WEB TECHNOLOGIES -->
+
+    <div class="card">
+      <h3>Web Technologies</h3>
+
+      <div class="skills">
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+          <p>HTML</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+          <p>CSS</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+          <p>React</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask">
+          <p>Flask</p>
+        </div>
+
+        <div>
+          <img src="https://streamlit.io/images/brand/streamlit-logo-primary-colormark-darktext.svg" alt="Streamlit">
+          <p>Streamlit</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- DATA SCIENCE AND ML -->
+
+    <div class="card">
+      <h3>Data Science & ML</h3>
+
+      <div class="skills">
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy">
+          <p>NumPy</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas">
+          <p>Pandas</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib">
+          <p>Matplotlib</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="OpenCV">
+          <p>OpenCV</p>
+        </div>
+
+        <div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn">
+          <p>Scikit-learn</p>
+        </div>
+
+        <div>
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg"
+            alt="Plotly"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+          >
+          <span class="logo-fallback">PLOTLY</span>
+          <p>Plotly</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- DATABASES AND BI -->
+
+    <div class="card">
+      <h3>Databases & BI</h3>
+
+      <div class="skills">
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+          <p>MySQL</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle">
+          <p>Oracle DB</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite">
+          <p>SQLite</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powerbi/powerbi-original.svg" alt="Power BI">
+          <p>Power BI</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- DEVOPS AND CLOUD -->
+
+    <div class="card">
+      <h3>DevOps & Cloud</h3>
+
+      <div class="skills">
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+          <p>Docker</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS">
+          <p>AWS</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+          <p>Git</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="Nginx">
+          <p>Nginx</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- OS AND TOOLS -->
+
+    <div class="card">
+      <h3>OS & Tools</h3>
+
+      <div class="skills">
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux">
+          <p>Linux</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" alt="Windows">
+          <p>Windows</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
+          <p>VS Code</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter">
+          <p>Jupyter</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= CERTIFICATIONS ================= -->
+
+<section id="certificates">
+
+  <h2>Certifications</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Cybersecurity Attack and Defense Fundamentals (Specialization)</h3>
+      <p>Coursera · EC-Council</p>
+      <a href="https://coursera.org/share/b9e9092359c7bc76eafe2dab67abb1c1" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+
+    <div class="card">
+      <h3>The Bits and Bytes of Computer Networking</h3>
+      <p>Coursera · Google</p>
+      <a href="https://coursera.org/share/a96bd5fb0257e068f9aa6fca2c4ffce5" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+
+    <div class="card">
+      <h3>Python for Data Science, AI & Development</h3>
+      <p>Coursera · IBM</p>
+      <a href="https://coursera.org/share/21ca154f358311bd2d034d100635be76" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+
+    <div class="card">
+      <h3>Data Structures</h3>
+      <p>Coursera · University of California San Diego</p>
+      <a href="https://coursera.org/share/5c4ab9661c42934e742460e5f2fb3ff0" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+
+    <div class="card">
+      <h3>Fundamentals of Network Communication</h3>
+      <p>Coursera · University of Colorado System</p>
+      <a href="https://coursera.org/share/e7aecd747b4e64a13b0a7a35122a807a" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+
+    <div class="card">
+      <h3>Java Programming: Solving Problems with Software</h3>
+      <p>Coursera · Duke University</p>
+      <a href="https://coursera.org/share/53ecb8890f8f04f0b2b846851e281159" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+
+    <div class="card">
+      <h3>Object-Oriented Design</h3>
+      <p>Coursera · University of Alberta</p>
+      <a href="https://coursera.org/share/7f77984f48c9b30baeff673c8119a034" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+  © 2026 Harsha Ganti · Portfolio
+</footer>
+
+</body>
+</html>
